@@ -354,3 +354,4 @@ I will mostly include resources that are tailored as much as possible to the rol
  - [Free Formatter](https://www.freeformatter.com/xml-formatter.html) - Formatter for XML, JSON, HTML.
  - [Diff Checker](https://www.diffchecker.com/) - Diff comparison.
  - [ChatGPT](https://chatgpt.com/) - Can be used to transform data.
+ - [Data Sanitizer](https://datasanitizer.app/) - Replaces hosts, users, IPs and other sensitive values in alerts and logs with consistent tokens before pasting into AI, then restores them in the answer. Runs in the browser.
