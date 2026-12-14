@@ -239,6 +239,7 @@ I will mostly include resources that are tailored as much as possible to the rol
 
 #### Emails
 - [MXToolbox Emails| DMARC, SPF, DKIM, Header Analyzer](https://mxtoolbox.com/NetworkTools.aspx?tab=Email)
+- [QuorumProof DMARC Checker](https://quorumproof.com/tools/dmarc-checker/) - Free browser lookup for domain DMARC TXT records and draft policy validation without signup.
 
 #### Multifunctional LookUp Services
 - [IPVoid](https://www.ipvoid.com/)
